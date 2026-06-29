@@ -1,4 +1,4 @@
-
+Get the ultimate Hide.me addon with premium Hide.me Addon | L2TP-support + 24/7-support. Featuring L2TP-support and 24/7-support, it's the best choice for secure and private
 
 
 
